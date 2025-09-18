@@ -1,0 +1,28 @@
+C:\Users\DaniD\CalculadoraProject\bin\Debug\net8.0\CalculadoraProject.exe
+C:\Users\DaniD\CalculadoraProject\bin\Debug\net8.0\CalculadoraProject.deps.json
+C:\Users\DaniD\CalculadoraProject\bin\Debug\net8.0\CalculadoraProject.runtimeconfig.json
+C:\Users\DaniD\CalculadoraProject\bin\Debug\net8.0\CalculadoraProject.dll
+C:\Users\DaniD\CalculadoraProject\bin\Debug\net8.0\CalculadoraProject.pdb
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.AssemblyInfoInputs.cache
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.AssemblyInfo.cs
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.csproj.CoreCompileInputs.cache
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.dll
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\refint\CalculadoraProject.dll
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.pdb
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\CalculadoraProject.genruntimeconfig.cache
+C:\Users\DaniD\CalculadoraProject\obj\Debug\net8.0\ref\CalculadoraProject.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\bin\Debug\net8.0\CalculadoraProject.exe
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\bin\Debug\net8.0\CalculadoraProject.deps.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\bin\Debug\net8.0\CalculadoraProject.runtimeconfig.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\bin\Debug\net8.0\CalculadoraProject.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\bin\Debug\net8.0\CalculadoraProject.pdb
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.AssemblyInfoInputs.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.AssemblyInfo.cs
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.csproj.CoreCompileInputs.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\refint\CalculadoraProject.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.pdb
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\CalculadoraProject.genruntimeconfig.cache
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Calculadora\obj\Debug\net8.0\ref\CalculadoraProject.dll
